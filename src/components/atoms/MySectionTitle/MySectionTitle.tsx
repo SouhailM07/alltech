@@ -1,0 +1,1 @@
+export default function MySectionTitle(){return <div>shadow component</div>}

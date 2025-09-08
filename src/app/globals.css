@@ -2,11 +2,12 @@
 @import "tw-animate-css";
 
 html {
-  @apply text-[18px];
+  @apply text-[18px] bg-my-main;
 }
 
 body {
   transition: 0.3s;
+  @apply bg-my-main;
 }
 
 .b {

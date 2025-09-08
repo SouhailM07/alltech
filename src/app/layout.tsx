@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { Roboto_Mono } from "next/font/google";
+import { DM_Sans } from "next/font/google";
 import "./globals.css";
 
-const geistMono = Roboto_Mono({
+const geistMono = DM_Sans({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
