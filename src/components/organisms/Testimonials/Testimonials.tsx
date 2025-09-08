@@ -49,7 +49,7 @@ const testimonials = [
 
 export default function Testimonials() {
   return (
-    <section className="bg-neutral-900 py-16 px-6">
+    <section className=" py-16 ">
       <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-200 mb-12">
         Customer Reviews
       </h2>

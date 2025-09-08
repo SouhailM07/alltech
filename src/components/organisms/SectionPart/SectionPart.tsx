@@ -1,1 +1,0 @@
-export default function SectionPart(){return <div>shadow component</div>}
