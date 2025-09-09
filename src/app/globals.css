@@ -7,7 +7,7 @@ html {
 
 body {
   transition: 0.3s;
-  @apply bg-my-main;
+  @apply bg-my-main text-white;
 }
 
 .b {

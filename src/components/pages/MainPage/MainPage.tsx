@@ -8,11 +8,13 @@ import ProductsSection, {
 } from "@/components/organisms/ProductsSection/ProductsSection";
 import Testimonials from "@/components/organisms/Testimonials/Testimonials";
 import { GiFlamer } from "react-icons/gi";
-import gamePadCover from "/public/6ZEeWmqH9cS37oJjcqtJy1wio.jpg";
-import product2 from "/public/xbiHeFVsvZXuJkr6gD9G8l4BVlQ.jpg";
-import product3 from "/public/aEuYQFP9V2vEAqGAemUiUo69Uc.jpg";
-import { ProductCardProps } from "@/components/molecules/ProductCard/ProductCard";
 import { BsStars } from "react-icons/bs";
+import {
+  arrivals,
+  blackFriday,
+  discounts,
+  hotDeals,
+} from "@/data/products.data";
 
 export default function MainPage() {
   let productSections: ProductsSectionsProps[] = [
@@ -23,7 +25,7 @@ export default function MainPage() {
           <GiFlamer className="text-orange-400" />
         </div>
       ),
-      products: cards,
+      products: hotDeals,
       seeMoreLink: "#",
     },
     {
@@ -33,7 +35,7 @@ export default function MainPage() {
           <BsStars className="text-white" />
         </div>
       ),
-      products: cards,
+      products: discounts,
       seeMoreLink: "#",
     },
     {
@@ -42,12 +44,21 @@ export default function MainPage() {
           <h1>New Arrival</h1>
         </div>
       ),
-      products: cards,
+      products: arrivals,
+      seeMoreLink: "#",
+    },
+    {
+      title: (
+        <div className="text-[1.6rem] font-medium flex items-center gap-2">
+          <h1>Black Friday</h1>
+        </div>
+      ),
+      products: blackFriday,
       seeMoreLink: "#",
     },
   ];
   return (
-    <div className="text-white">
+    <>
       <Navbar />
       <Hero />
       <BlackFriday />
@@ -60,34 +71,6 @@ export default function MainPage() {
         <Testimonials />
         <NewsLetter />
       </div>
-      <Footer />
-    </div>
+    </>
   );
 }
-
-let cards: ProductCardProps[] = [
-  {
-    title: "game pad",
-    cover: product2,
-    price: 1000,
-    sellType: "hot",
-    category: "Accessories",
-    description: "Description 1",
-  },
-  {
-    title: "game pad",
-    cover: gamePadCover,
-    price: 1000,
-    sellType: "hot",
-    category: "Accessories",
-    description: "Description 1",
-  },
-  {
-    title: "game pad",
-    cover: product3,
-    price: 1000,
-    sellType: "hot",
-    category: "Accessories",
-    description: "Description 1",
-  },
-];

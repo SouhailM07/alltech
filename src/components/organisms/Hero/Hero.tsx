@@ -10,6 +10,7 @@ import Autoplay from "embla-carousel-autoplay";
 import Image from "next/image";
 import img1 from "/public/0UN1VByQhGCrUTOqrztcjeuoU.jpg";
 import img2 from "/public/QyXIOhvNecIrpFhleif5OsLk7Zw.jpg";
+import img3 from "/public/zEUXSTEIA359qKqH5DIF5S2SEc.jpg";
 
 export default function Hero() {
   return (
@@ -34,7 +35,7 @@ export default function Hero() {
 }
 
 const HeroCarousel = () => {
-  let slides = [img1, img2];
+  let slides = [img1, img2, img3];
   return (
     <Carousel
       className="self-center"

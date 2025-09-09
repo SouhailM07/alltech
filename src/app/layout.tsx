@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans } from "next/font/google";
 import "./globals.css";
+import Footer from "@/components/organisms/Footer/Footer";
 
 const geistMono = DM_Sans({
   variable: "--font-geist-mono",
@@ -19,7 +20,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={` ${geistMono.variable} antialiased`}>{children}</body>
+      <body className={` ${geistMono.variable} antialiased`}>
+        {children}
+        <Footer />
+      </body>
     </html>
   );
 }

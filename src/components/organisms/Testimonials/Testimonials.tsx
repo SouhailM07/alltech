@@ -1,46 +1,51 @@
 import Image from "next/image";
 import { IoIosStar } from "react-icons/io";
-import avt1 from "/public/6IwDEvyEz7aIpbO3RHe6eiLaqKw.jpg";
+import avt1 from "/public/HLilb7Suc7wiZ7lhjekvgpPzBo.png";
+import avt2 from "/public/WOsOThRM97wd3vsObpKIdYip6E.jpg";
+import avt3 from "/public/K6cUNifhQFa6qEX3kqNwfqMkiY.jpg";
+import avt4 from "/public/a6V9t9YFzI29cz5gMQRbfWgjVS4.jpg";
+import avt5 from "/public/6IwDEvyEz7aIpbO3RHe6eiLaqKw.jpg";
+import avt6 from "/public/7jUT9jzB9CAIAUgaLss8Hersw.jpg";
 
 const testimonials = [
   {
     name: "Gabriel",
-    image: "/avatars/gabriel.jpg", // place images in public/avatars
+    image: avt1,
     rating: 5,
     title: "Totally Worth It!",
     text: "The website was easy to navigate, the checkout process smooth, and delivery was faster than expected. The product quality exceeded my expectations. Highly recommend!",
   },
   {
     name: "Anya",
-    image: "/avatars/anya.jpg",
+    image: avt2,
     rating: 5,
     title: "Didn’t Regret it.",
     text: "Navigating the site was straightforward, the transaction concluded seamlessly, and the shipment arrived sooner than anticipated. Strongly endorsed!",
   },
   {
     name: "Luke",
-    image: "/avatars/luke.jpg",
+    image: avt3,
     rating: 5,
     title: "Loving It!",
     text: "Navigation through the site was intuitive, and the shipment arrived quicker than anticipated. The product standard surpassed my forecasts. Strongly endorse!",
   },
   {
     name: "Esther",
-    image: "/avatars/esther.jpg",
+    image: avt4,
     rating: 5,
     title: "My Go To Everytime.",
     text: "Navigating the site was a breeze, transactions seamless, and the delivery outpaced our projection. Highly endorse!",
   },
   {
     name: "Ava",
-    image: "/avatars/ava.jpg",
+    image: avt5,
     rating: 5,
     title: "Swift Delivery, OMG!",
     text: "The purchase completion was seamless, delivery faster than anticipated, and the quality surpassed my expectations. Can’t recommend it enough!",
   },
   {
     name: "Kim",
-    image: "/avatars/kim.jpg",
+    image: avt6,
     rating: 5,
     title: "I Get Everything From Here",
     text: "The transaction was seamless, delivery arrived quicker than anticipated, and the product performance surpassed my anticipation. Strongly endorse!",
@@ -61,16 +66,18 @@ export default function Testimonials() {
             className="bg-neutral-800 rounded-xl p-6 text-gray-300 shadow hover:shadow-lg transition"
           >
             {/* Top section: avatar + name + stars */}
-            <div className="flex items-center justify-between mb-4">
-              <div className="flex items-center gap-3">
+            <div className="flex  items-center justify-between mb-[2rem]">
+              <div className="flex items-center gap-4">
                 <Image
-                  src={avt1}
+                  src={t.image}
                   alt={t.name}
-                  width={48}
-                  height={48}
-                  className="rounded-full aspect-square"
+                  width={58}
+                  height={58}
+                  className="rounded-full object-cover object-center aspect-square"
                 />
-                <span className="font-semibold text-white">{t.name}</span>
+                <span className="text-[1.4rem] font-semibold text-white">
+                  {t.name}
+                </span>
               </div>
 
               <div className="flex text-white gap-1 text-lg">

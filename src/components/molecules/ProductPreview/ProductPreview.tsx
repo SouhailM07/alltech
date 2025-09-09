@@ -1,0 +1,1 @@
+export default function ProductPreview(){return <div>shadow component</div>}
