@@ -1,9 +1,9 @@
 export default function Footer() {
   return (
-    <footer className="bg-my-primary text-white mt-[4rem] flex justify-between py-[3rem] px-[3rem] w-full">
-      <section className="font-medium flex ">
-        <div className="w-[22rem] space-y-[1.2rem]">
-          <h1 className="text-[2.4rem] leading-[2.8rem]">
+    <footer className="bg-my-primary text-white mt-[4rem] flex max-lg:flex-col  gap-[2rem] justify-between py-[3rem] px-[2rem] lg:px-[3rem] w-full">
+      <section className="font-medium flex max-md:text-center">
+        <div className="w-[22rem] md:space-y-[1.2rem] ">
+          <h1 className="md:text-[2.4rem] md:leading-[2.8rem] text-[1.4rem]">
             All tech products. <br /> One place.
           </h1>
           <h2 className="text-sm text-[#919191]">
@@ -12,11 +12,13 @@ export default function Footer() {
           </h2>
         </div>
       </section>
-      <section className="max-w-6xl grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-[2.8rem] place-items-center">
+      <section className="max-w-6xl grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-[2rem] md:gap-[2.8rem] place-items-center">
         {footerSections.map((section) => (
           <div key={section.title}>
-            <h3 className="text-white font-medium mb-4">{section.title}</h3>
-            <ul className="space-y-2 ">
+            <h3 className="text-white font-medium mb-4 max-md:text-center">
+              {section.title}
+            </h3>
+            <ul className="flex flex-col gap-y-2 max-md:items-center">
               {section.links.map((link) => (
                 <li key={link.label}>
                   <a
