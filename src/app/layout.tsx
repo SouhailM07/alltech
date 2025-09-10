@@ -1,11 +1,23 @@
 import type { Metadata } from "next";
-import { DM_Sans } from "next/font/google";
+import { DM_Sans, DM_Serif_Text, Roboto } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/organisms/Footer/Footer";
 
-const geistMono = DM_Sans({
-  variable: "--font-geist-mono",
+const font1 = DM_Sans({
+  variable: "--font-dm-sans",
   subsets: ["latin"],
+});
+
+const font2 = DM_Serif_Text({
+  variable: "--font-dm-serif",
+  subsets: ["latin"],
+  weight: ["400"],
+});
+
+const font3 = Roboto({
+  variable: "--font-roboto",
+  subsets: ["latin"],
+  weight: ["400", "500", "700"],
 });
 
 export const metadata: Metadata = {
@@ -20,7 +32,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={` ${geistMono.variable} antialiased`}>
+      <body className={` ${font1.className}  antialiased`}>
         {children}
         <Footer />
       </body>

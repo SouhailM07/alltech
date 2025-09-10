@@ -1,0 +1,47 @@
+import Image from "next/image";
+
+import {
+  arrivals,
+  blackFriday,
+  discounts,
+  hotDeals,
+} from "@/data/products.data";
+import { Tag } from "@/components/molecules/ProductCard/ProductCard";
+import NewsLetter from "@/components/organisms/NewsLetter/NewsLetter";
+import Testimonials from "@/components/organisms/Testimonials/Testimonials";
+
+export default async function Page({ params }: { params: { id: string } }) {
+  const { id } = params;
+  let productName = id.split("%20").join(" ");
+  let products = [...hotDeals, ...arrivals, ...blackFriday, ...discounts];
+  let productData = products.find((e) => e.title == productName);
+
+  return (
+    <main className="h-full pt-[4rem] space-y-[4rem]">
+      <section className="max-w-[70rem] py-[2rem] mx-auto gap-[4rem] place-items-center grid grid-cols-2">
+        <article className="h-full">
+          <Tag type={productData?.sellType || "hot"} />
+          <Image
+            src={productData?.cover || ""}
+            alt="product img"
+            className="  object-cover h-[40rem]  rounded-3xl"
+          />
+        </article>
+        <article className="h-full w-full flex-col flex justify-between pb-[2rem]">
+          <article>
+            <div>{productData?.category}</div>
+            <h1>{productData?.title}</h1>
+            <h2>{productData?.price}</h2>
+            <p>{productData?.description}</p>
+          </article>
+          <button className="bg-gray-500 rounded-full py-2">
+            <span>Buy Now - </span>
+            <span>${productData?.price}</span>
+          </button>
+        </article>
+      </section>
+      <Testimonials />
+      <NewsLetter />
+    </main>
+  );
+}

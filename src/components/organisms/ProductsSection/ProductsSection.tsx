@@ -28,7 +28,7 @@ export default function ProductsSection({
           <RiArrowRightSLine className="text-[2rem]" />
         </Link>
       </article>
-      <ul className="grid grid-cols-3 place-items-center gap-[1rem]">
+      <ul className="grid grid-cols-3 place-items-center gap-[2.4rem]">
         {products.map((card, index) => (
           <ProductCard {...card} key={index} />
         ))}

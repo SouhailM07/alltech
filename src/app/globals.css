@@ -2,7 +2,7 @@
 @import "tw-animate-css";
 
 html {
-  @apply text-[18px] bg-my-main;
+  @apply text-[18px]! bg-my-main;
 }
 
 body {
