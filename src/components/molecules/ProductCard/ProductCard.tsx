@@ -18,14 +18,15 @@ export default function ProductCard(props: ProductCardProps) {
   return (
     <Link
       href={`/${props.title}`}
-      className="w-[22rem] overflow-hidden inline-block! "
+      className="w-full overflow-hidden inline-block! "
     >
       <div className=" w-full overflow-hidden group rounded-3xl ">
         <Tag type={props.sellType} />
         <Image
           src={props.cover}
           alt="product cover "
-          className=" h-[20rem] object-cover group-hover:scale-105 duration-200 "
+          // h-[20rem]
+          className=" w-full aspect-square object-cover group-hover:scale-105 duration-200 "
         />
       </div>
       <div className="flexBetween mt-3 mb-2">

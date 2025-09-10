@@ -55,7 +55,7 @@ const testimonials = [
 export default function Testimonials() {
   return (
     <section className=" py-16 ">
-      <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-200 mb-12">
+      <h2 className="bg-gradient-to-r from-white via-neutral-300 bg-clip-text text-3xl md:text-4xl font-bold text-transparent text-center  mb-12">
         Customer Reviews
       </h2>
 
@@ -63,7 +63,7 @@ export default function Testimonials() {
         {testimonials.map((t, i) => (
           <li
             key={i}
-            className="bg-neutral-800 rounded-xl p-6 text-gray-300 shadow hover:shadow-lg transition"
+            className="bg-neutral-800 rounded-xl p-4 sm:p-6 text-gray-300 shadow hover:shadow-lg transition"
           >
             {/* Top section: avatar + name + stars */}
             <div className="flex  items-center justify-between mb-[2rem]">
@@ -75,12 +75,12 @@ export default function Testimonials() {
                   height={58}
                   className="rounded-full object-cover object-center aspect-square"
                 />
-                <span className="text-[1.4rem] font-semibold text-white">
+                <span className="text-[1.2rem] sm:text-[1.4rem] font-semibold text-white">
                   {t.name}
                 </span>
               </div>
 
-              <div className="flex text-white gap-1 text-lg">
+              <div className="flex text-white gap-1 sm:text-lg">
                 {Array.from({ length: t.rating }).map((_, idx) => (
                   <IoIosStar key={idx} />
                 ))}
@@ -88,7 +88,9 @@ export default function Testimonials() {
             </div>
 
             {/* Review content */}
-            <h3 className="text-lg font-semibold text-white mb-2">{t.title}</h3>
+            <h3 className="sm:text-lg font-semibold text-white mb-2">
+              {t.title}
+            </h3>
             <p className="text-sm leading-relaxed">{t.text}</p>
           </li>
         ))}

@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
-    <footer className="bg-my-primary text-white mt-[4rem] flex max-lg:flex-col  gap-[2rem] justify-between py-[3rem] px-[2rem] lg:px-[3rem] w-full">
-      <section className="font-medium flex max-md:text-center">
+    <footer className="bg-my-primary text-white mt-[4rem]  flex max-lg:flex-col  gap-[2rem] justify-between py-[3rem] px-[2rem] lg:px-[3rem] w-full">
+      <section className="font-medium flex max-md:text-center max-md:justify-center">
         <div className="w-[22rem] md:space-y-[1.2rem] ">
           <h1 className="md:text-[2.4rem] md:leading-[2.8rem] text-[1.4rem]">
             All tech products. <br /> One place.
@@ -12,7 +12,7 @@ export default function Footer() {
           </h2>
         </div>
       </section>
-      <section className="max-w-6xl grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-[2rem] md:gap-[2.8rem] place-items-center">
+      <section className="max-w-6xl grid grid-cols-1  md:grid-cols-3 gap-[2rem] md:gap-[2.8rem] place-items-center">
         {footerSections.map((section) => (
           <div key={section.title}>
             <h3 className="text-white font-medium mb-4 max-md:text-center">

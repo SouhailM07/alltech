@@ -2,7 +2,7 @@ import { FaBolt } from "react-icons/fa";
 
 export default function BlackFriday() {
   return (
-    <ul className=" flex gap-[1rem] translate-y-[-1rem] -rotate-1 overflow-hidden py-1 text-sm bg-my-primary justify-start px-[2rem]">
+    <ul className=" flex md:gap-[1rem] translate-y-[-1rem] -rotate-1 overflow-hidden py-1 text-sm bg-my-primary justify-start px-[1rem] md:px-[2rem]">
       {Array(10)
         .fill("")
         .map((_, i) => (

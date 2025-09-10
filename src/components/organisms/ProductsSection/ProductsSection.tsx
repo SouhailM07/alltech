@@ -18,7 +18,7 @@ export default function ProductsSection({
 }: ProductsSectionsProps) {
   return (
     <section className="space-y-[2rem]">
-      <article className="flex items-center gap-[2rem] ">
+      <article className="flex items-center gap-[2rem] max-md:justify-between">
         {title}
         <Link
           href={seeMoreLink}
@@ -28,7 +28,7 @@ export default function ProductsSection({
           <RiArrowRightSLine className="text-[2rem]" />
         </Link>
       </article>
-      <ul className="grid grid-cols-3 place-items-center gap-[2.4rem]">
+      <ul className="grid md:grid-cols-2 grid-cols-1 lg:grid-cols-3 place-items-center gap-[2.4rem]">
         {products.map((card, index) => (
           <ProductCard {...card} key={index} />
         ))}

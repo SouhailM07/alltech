@@ -59,18 +59,18 @@ export default function MainPage() {
   ];
   return (
     <>
-      {/* <Navbar /> */}
-      {/* <Hero /> */}
-      {/* <BlackFriday /> */}
-      {/* <div className="px-[2rem] space-y-[2rem] mt-[4rem]">
-        <ul className="space-y-[4rem]">
+      <Navbar />
+      <Hero />
+      <BlackFriday />
+      <div className="  px-[1rem] md:px-[2rem] space-y-[2rem] mt-[4rem]">
+        <ul className=" mx-auto max-w-[84rem] space-y-[4rem]">
           {productSections.map((e, i) => (
             <ProductsSection key={i} {...e} />
           ))}
-        </ul> */}
-      {/* <Testimonials /> */}
-      {/* <NewsLetter /> */}
-      {/* </div> */}
+        </ul>
+        <Testimonials />
+        <NewsLetter />
+      </div>
     </>
   );
 }
