@@ -1,5 +1,6 @@
 import { Tag } from "@/components/molecules/ProductCard/ProductCard";
 import Navbar from "@/components/organisms/Navbar/Navbar";
+import NewsLetter from "@/components/organisms/NewsLetter/NewsLetter";
 import Testimonials from "@/components/organisms/Testimonials/Testimonials";
 import {
   hotDeals,
@@ -61,6 +62,7 @@ export default function ProductCard({ params }) {
           </section>
         </section>
         <Testimonials />
+        <NewsLetter />
       </main>
     </>
   );
